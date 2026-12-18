@@ -163,11 +163,7 @@ h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;margin-bottom:2.2rem;text-alig
 .body p{margin:0 0 1rem;color:var(--muted)}
 .body ul{margin:0;padding-left:1.2rem}
 .body li{margin-bottom:.3rem}
-.featured{display:grid;grid-template-columns:1fr;margin-bottom:2rem}
-.featured .carrusel{min-height:0;aspect-ratio:2/1}
-.featured .body ul{columns:2;column-gap:2rem}
-.featured .body li{break-inside:avoid}
-@media (max-width:760px){.featured .carrusel{aspect-ratio:16/9}.featured .body ul{columns:1}}
+.featured{display:grid;grid-template-columns:1.2fr 1fr;margin-bottom:2rem}
 .featured .media{min-height:300px;position:relative;text-decoration:none}
 .pill{position:absolute;top:.8rem;left:.8rem;z-index:2;background:var(--accent);color:#04223f;font-weight:700;font-size:.82rem;line-height:1.5;padding:.1rem .75rem;border-radius:99px}
 .pill.soon{background:var(--accent-2)}
